@@ -1,4 +1,4 @@
-<img width="605" height="382" alt="image" src="https://github.com/user-attachments/assets/30047408-cb2c-438c-bf3e-c4f505e2b308" /># Data Warehouse and Analytics Project
+# Data Warehouse and Analytics Project
 Building a modern data warehouse with SQL Server, including ETL processes, data modeling, and analytics.
 
 You take raw files from two systems, a CRM and an ERP, and build one data warehouse in SQL Server. At the end, the data is clean and ready for analysis.
